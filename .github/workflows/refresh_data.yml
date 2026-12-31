@@ -86,3 +86,5 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+# Post-import validation baseline: Actions enabled; production flags unchanged.
